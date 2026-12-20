@@ -1,8 +1,19 @@
 {
-  "name":"rajshahi-mart",
-  "version":"1.0.0",
-  "private":true,
-  "description":"Rajshahi-Mart ecommerce starter",
-  "scripts":{"start":"node server.js","dev":"node --watch server.js"},
-  "dependencies":{"better-sqlite3":"^11.8.1","express":"^4.21.2"}
+  "name": "rajshahi-mart",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Rajshahi-Mart e-commerce starter with PostgreSQL and admin tools",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "express-rate-limit": "^7.5.0",
+    "pg": "^8.13.1"
+  }
 }
