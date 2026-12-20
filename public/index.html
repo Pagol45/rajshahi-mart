@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rajshahi-Mart</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+<a href="/" class="brand">Rajshahi-Mart</a>
+<nav>
+<a href="#shop">Shop</a>
+<a href="#cart">Cart <b id="cartCount">0</b></a>
+<a href="#admin">Admin</a>
+</nav>
+</header>
+<section class="hero">
+<h1>তোমার পছন্দের পণ্য, এক জায়গায়</h1>
+<p>Welcome to Rajshahi-Mart</p>
+<a class="button" href="#shop">Shop Now</a>
+</section>
+<main>
+<section id="shop">
+<h2>Products</h2>
+<input id="search" placeholder="পণ্য খুঁজুন...">
+<div id="products" class="products"></div>
+</section>
+<section id="cart">
+<h2>তোমার Cart</h2>
+<div id="cartItems"></div>
+<p>মোট: ৳<span id="cartTotal">0</span></p>
+</section>
+<section id="checkout">
+<h2>Checkout</h2>
+<form id="checkoutForm">
+<label>নাম <input name="customer_name" required></label>
+<label>মোবাইল <input name="phone" required></label>
+<label>ঠিকানা <textarea name="address" required></textarea></label>
+<label>Payment
+<select name="payment_method">
+<option value="COD">Cash on Delivery</option>
+<option value="bKash">bKash</option>
+<option value="Nagad">Nagad</option>
+</select></label>
+<label>Transaction ID <input name="payment_reference"></label>
+<button class="button">Place Order</button>
+<p id="checkoutMessage"></p>
+</form>
+</section>
+<section id="admin">
+<h2>Admin Panel</h2>
+<input id="adminKey" type="password" placeholder="Admin Key">
+<button id="loadOrders" class="button">Load Orders</button>
+<div id="adminMessage"></div>
+<div id="orders"></div>
+<h3>নতুন Product যোগ করো</h3>
+<form id="productForm">
+<input name="name" placeholder="Product Name" required>
+<input name="category" placeholder="Category" required>
+<textarea name="description" placeholder="Description"></textarea>
+<input name="price" type="number" placeholder="Price" required>
+<input name="stock" type="number" placeholder="Stock" required>
+<input name="image_url" type="url" placeholder="Image URL">
+<button class="button">Add Product</button>
+</form>
+</section>
+</main>
+<footer>© Rajshahi-Mart</footer>
+<script src="/app.js"></script>
+</body>
+</html>
